@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Keep this file
+!.gitignore
+
+# Allow v8 folder but ignore its contents by default
+!v8/
+v8/*
+
+# Keep only the selected files
+!v8/pred.ipynb
+!v8/preprocess.py
+!v8/feature_selection.ipynb
+!v8/exploration.ipynb
