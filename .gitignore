@@ -1,8 +1,9 @@
 # Ignore everything by default
 *
 
-# Keep this file
+# Keep this file and README
 !.gitignore
+!README.md
 
 # Allow v8 folder but ignore its contents by default
 !v8/
